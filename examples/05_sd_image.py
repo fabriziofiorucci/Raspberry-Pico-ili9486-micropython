@@ -34,10 +34,10 @@ no header.  Convert any image to this format on your PC before copying to SD:
 
 SD wiring (SPI, default pins)
 ------------------------------
-    SD CS    → GP22
-    SD MOSI  → GP23
-    SD MISO  → GP24
-    SD SCK   → GP25
+    SD CS/SS → GP17
+    SD MOSI  → GP19
+    SD MISO  → GP16
+    SD SCK   → GP18
 
 """
 
@@ -55,10 +55,10 @@ IMG_WIDTH   = 480               # pixels — must match your converted image
 IMG_HEIGHT  = 320
 
 # SD card SPI pins
-SD_CS   = 22
-SD_MOSI = 23
-SD_MISO = 24
-SD_SCK  = 25
+SD_MISO = 16
+SD_CS   = 17
+SD_SCK  = 18
+SD_MOSI = 19
 
 # Read chunk size in pixels.  480 px = one full landscape row = 960 bytes.
 # Larger chunks are faster but use more RAM.  Keep it a multiple of IMG_WIDTH

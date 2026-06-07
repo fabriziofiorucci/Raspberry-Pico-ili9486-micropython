@@ -53,12 +53,12 @@
 
 ### SD Card (SPI, optional)
 
-| Shield Pin | Pico GPIO | Pico Physical Pin | Description             |
-|------------|-----------|-------------------|-------------------------|
-| SD_SS      | GP22      | Pin 29            | SD card chip select     |
-| SD_DI      | GP23      | Pin 30*           | SD SPI MOSI (use SPI1)  |
-| SD_DO      | GP24      | Pin 31*           | SD SPI MISO (use SPI1)  |
-| SD_SCK     | GP25      | Pin 32*           | SD SPI clock (use SPI1) |
+| Shield Pin | Pico GPIO | Pico Physical Pin | Description                    |
+|------------|-----------|-------------------|--------------------------------|
+| SD_DO      | GP16      | Pin 21*           | SD SPI MISO (use SPI0)         |
+| SD_SS      | GP17      | Pin 22            | SD card chip select (use SPI0) |
+| SD_SCK     | GP18      | Pin 24*           | SD SPI clock (use SPI0)        |
+| SD_DI      | GP19      | Pin 25*           | SD SPI MOSI (use SPI0)         |
 
 *Use `machine.SPI(1, ...)` and the `sdcard` MicroPython module for SD card access.
 
