@@ -60,7 +60,7 @@
 | SD_SCK     | GP18      | Pin 24*           | SD SPI clock (use SPI0)        |
 | SD_DI      | GP19      | Pin 25*           | SD SPI MOSI (use SPI0)         |
 
-*Use `machine.SPI(1, ...)` and the `sdcard` MicroPython module for SD card access.
+*Use `machine.SPI(0, ...)` and the `sdcard` MicroPython module for SD card access.
 
 ### Display Resolution
 
