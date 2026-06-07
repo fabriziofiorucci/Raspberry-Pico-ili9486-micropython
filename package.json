@@ -1,0 +1,9 @@
+{
+  "urls": [
+    ["ili9486/__init__.py",  "github:fabriziofiorucci/Raspberry-Pico-ili9486-micropython/ili9486/__init__.py"],
+    ["ili9486/driver.py",    "github:fabriziofiorucci/Raspberry-Pico-ili9486-micropython/ili9486/driver.py"],
+    ["ili9486/colors.py",    "github:fabriziofiorucci/Raspberry-Pico-ili9486-micropython/ili9486/colors.py"],
+    ["ili9486/fonts.py",     "github:fabriziofiorucci/Raspberry-Pico-ili9486-micropython/ili9486/fonts.py"]
+  ],
+  "version": "1.0.0"
+}

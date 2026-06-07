@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.mpy
+.DS_Store
+.vscode/
+*.egg-info/
+dist/
+build/
