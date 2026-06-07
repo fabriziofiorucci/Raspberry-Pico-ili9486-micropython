@@ -44,14 +44,14 @@ Demonstrates the erase-then-redraw animation pattern.
 
 ---
 
-### 05_dashboard.py — System Dashboard
+### 04_dashboard.py — System Dashboard
 
 Reads the Pico's built-in temperature sensor and plots a rolling 60-second
 temperature graph. Shows current value and uptime. No extra hardware needed.
 
 ---
 
-### 06_sd_image.py — SD Card Image Viewer
+### 05_sd_image.py — SD Card Image Viewer
 
 Loads a raw RGB565 `.bin` image from an SD card and streams it directly to the
 display using `push_pixels()` — no full image buffer needed, so it works within
