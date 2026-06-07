@@ -26,8 +26,6 @@ mpremote cp examples/01_hello_world.py :main.py
 A great starting point. Fills the screen, draws text at multiple sizes, then renders
 every available primitive: lines, rectangles, rounded rectangles, circles, triangles.
 
-![screenshot placeholder](../docs/01_hello_world.png)
-
 ---
 
 ### 02_colors_gradient.py — Gradients & Palette
